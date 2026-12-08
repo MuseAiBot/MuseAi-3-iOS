@@ -1,11 +1,16 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-3-iOS&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-3-iOS banner" />
 # MuseAi-3-iOS
 > Desktop Buddy for Apple platforms - an Apple-native conversion of the Electron Desktop Buddy for iOS, macOS, and watchOS, with three isolated WKWebView sessions for Muse 3, Muse 2, and Muse 1.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
 ![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
 </div>
+
+## Diagrams
+
+![Three isolated sessions — one app, three Muses](images/three-sessions.png)
+![Apple platforms only — what each target is](images/platform-matrix.png)
+![From checkout to unsigned builds — the local + CI path](images/build-pipeline.png)
 
 ---
 
